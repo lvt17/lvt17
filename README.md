@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://profile.f2clabs.com">
-    <img src="./assets/banner.svg" alt="Lieu Vinh Toan, Full-Stack Software Engineer & AI Systems Builder" width="100%" />
+    <img src="./assets/banner.jpg" alt="Lieu Vinh Toan, Full-Stack Software Engineer & AI Systems Builder" width="100%" />
   </a>
 </div>
 
